@@ -13,3 +13,24 @@ Built-in functions are functions that emit a command to a `Turtle`. These are:
 | back          | bk             | steps: int| Moves the turtle `steps` backward.|
 | left          | lt             | degrees: int | Turns the turtle by `degrees` to the left. |
 | right         | rt             | degress: int | Turns the turtle by `degrees` to the right. |
+
+The mapping from color numbers to colors is in adherence to the original LOGO specification.
+
+| Number | Color |
+| ------- | ----- |
+| 0 | black |
+| 1 | blue |
+| 2 | green |
+| 3 | cyan |
+| 4 | red |
+| 5 | magenta |
+| 6 | yellow |
+| 7 | white |
+| 8 | brown |
+| 9 | tan |
+| 10 | forest |
+| 11 | aqua |
+| 12 | salmon |
+| 13 | violet |
+| 14 | orange |
+| 15 | grey |
